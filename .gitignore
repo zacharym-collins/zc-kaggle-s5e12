@@ -2,6 +2,7 @@
 .venv/
 __pycache__
 input/
+others/
 
 # Files
 data_description.txt
