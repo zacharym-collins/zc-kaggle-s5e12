@@ -1,8 +1,4 @@
 # Directories
 .venv/
 __pycache__
-
-# Data
-input/sample_submission.csv
-input/test.csv
-input/train.csv
+input/
