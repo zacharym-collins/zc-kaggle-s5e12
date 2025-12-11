@@ -3,6 +3,8 @@
 __pycache__
 input/
 others/
+catboost_info/
 
 # Files
 data_description.txt
+submission.csv
